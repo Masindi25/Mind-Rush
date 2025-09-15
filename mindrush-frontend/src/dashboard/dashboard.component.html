@@ -1,0 +1,67 @@
+<div class="dashboard">
+  <header class="dash-header">
+    <h2>MindRush!</h2>
+    <nav>
+      <a routerLink="/" class="nav-link">Home</a>
+      <a routerLink="/register" class="nav-link">Register</a>
+      <a routerLink="/login" class="nav-link">Login</a>
+    </nav>
+
+    <!-- <div class="hero-image">
+      <img src="assets/images/hero-image.png" alt="Hero Image">
+    </div> -->
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Sharpen your mind. One quiz at a time.</h2>
+      <p>Jump back in with curated challenges tailored to you.</p>
+      <a routerLink="/register" class="get-started-btn">Get Started</a>
+    </div>
+  </section>
+
+  <div class="dashboard-container">
+    <div class="quick-actions">
+      <a routerLink="/dashboard" class="btn ghost">View Leaderboard</a>
+      <a routerLink="/dashboard" class="btn ghost">Recent Activity</a>
+    </div>
+
+  
+  </div>
+
+  <section class="carousel">
+    <h1>Your Quizzes</h1>
+    <div class="track">
+      <div class="slide1" *ngFor="let quiz of quizzes">
+        <h3>{{ quiz.title }}</h3>
+        <p>{{ quiz.description }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <div class="card-top">
+        <span class="chip">This week</span>
+      </div>
+      <h3>Your Stats</h3>
+      <p>Recent quizzes, average score, streaks.</p>
+    </div>
+    <div class="card">
+      <div class="card-top">
+        <span class="chip">For you</span>
+      </div>
+      <h3>Recommended</h3>
+      <p>Suggested categories to try next.</p>
+    </div>
+    <div class="card">
+      <div class="card-top">
+        <span class="chip">Resume</span>
+      </div>
+      <h3>Continue</h3>
+      <p>Pick up where you left off.</p>
+    </div>
+  </section>
+</div>
+
+

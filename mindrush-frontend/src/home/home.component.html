@@ -1,10 +1,29 @@
 <div class="container">
-  <h1>ThinkFast!</h1>
+  <h1>MindRush!</h1>
   <p>
     Test your knowledge and sharpen your mind with our lightning-fast quizzes.
     Are you ready for the challenge?
   </p>
-  <button class="btn">Start the Quiz</button>
+  <a class="btn" routerLink="/register" aria-label="Start the quiz by registering">Start the Quiz</a>
+
+  <div class="carousel">
+    <button class="nav prev" (click)="prev()" aria-label="Previous slide">‹</button>
+    <div class="track">
+      <div class="slide" *ngFor="let slide of slides; index as i" [class.active]="i === activeIndex">
+        <h3>{{ slide.title }}</h3>
+        <p>{{ slide.text }}</p>
+      </div>
+    </div>
+    <button class="nav next" (click)="next()" aria-label="Next slide">›</button>
+  </div>
+
+  <div class="dots">
+    <button *ngFor="let s of slides; index as i"
+            class="dot"
+            [class.active]="i === activeIndex"
+            (click)="goTo(i)"
+            [attr.aria-label]="'Go to slide ' + (i + 1)"></button>
+  </div>
 
   <div class="features">
     <div class="card">
@@ -18,6 +37,12 @@
       <h3>Track Your Progress</h3>
       <p>
         See how you stack up with detailed scores and feedback after every round.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Curated Categories</h3>
+      <p>
+        Pick from science, history, tech, sports, and more. New sets added weekly.
       </p>
     </div>
   </div>

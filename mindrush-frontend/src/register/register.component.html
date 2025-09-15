@@ -1,0 +1,39 @@
+<div class="register-container">
+    <h2>Register Now</h2>
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <label for="username">Username</label>
+      <input type="text" id="username" formControlName="username" placeholder="Choose a username" [class.invalid]="f['username'].touched && f['username'].invalid" />
+      <div class="error" *ngIf="f['username'].touched && f['username'].errors">
+        <span *ngIf="f['username'].errors['required']">Username is required.</span>
+        <span *ngIf="f['username'].errors['minlength']">At least 3 characters.</span>
+      </div>
+  
+      <label for="email">Email</label>
+      <input type="email" id="email" formControlName="email" placeholder="Enter your email" [class.invalid]="f['email'].touched && f['email'].invalid" />
+      <div class="error" *ngIf="f['email'].touched && f['email'].errors">
+        <span *ngIf="f['email'].errors['required']">Email is required.</span>
+        <span *ngIf="f['email'].errors['email']">Enter a valid email.</span>
+      </div>
+  
+      <label for="password">Password</label>
+      <input type="password" id="password" formControlName="password" placeholder="Create a password" [class.invalid]="f['password'].touched && f['password'].invalid" />
+      <div class="error" *ngIf="f['password'].touched && f['password'].errors">
+        <span *ngIf="f['password'].errors['required']">Password is required.</span>
+        <span *ngIf="f['password'].errors['minlength']">At least 6 characters.</span>
+      </div>
+  
+      <label for="confirm-password">Confirm Password</label>
+      <input type="password" id="confirm-password" formControlName="confirmPassword" placeholder="Re-enter your password" [class.invalid]="(f['confirmPassword'].touched && f['confirmPassword'].invalid) || (form.touched && form.errors?.['passwordsMismatch'])" />
+      <div class="error" *ngIf="f['confirmPassword'].touched && f['confirmPassword'].errors">
+        <span *ngIf="f['confirmPassword'].errors['required']">Please confirm your password.</span>
+      </div>
+      <div class="error" *ngIf="form.touched && form.errors?.['passwordsMismatch']">
+        Passwords do not match.
+      </div>
+  
+      <button type="submit" [disabled]="form.invalid">Register</button>
+      <a routerLink="/login" class="back-link">Already have an account? Log in!</a>
+      <a routerLink="/" class="back-link">Back to Homepage</a>
+    </form>
+  </div>
+  
