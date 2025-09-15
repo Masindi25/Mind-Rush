@@ -1,0 +1,96 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #0b0f2e, #0f1635);
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 6rem;
+  font-weight: 700;
+  color: #d46fff;
+  margin-bottom: 12rem;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+  color: white;
+}
+
+.btn {
+  background: #00e0d6;
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0b0f2e;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #00c7bd;
+  transform: scale(1.05);
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #0d1230;
+  border: 2px solid #d46fff;
+  border-radius: 12px;
+  padding: 2rem;
+  flex: 1 1 300px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #00e0d6;
+}
+
+.icon {
+  font-size: 2rem;
+  color: #00e0d6;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+  color: #00e0d6;
+}
+
+.card p {
+  font-size: 1rem;
+  color: #cfcfcf;
+}
