@@ -1,3 +1,11 @@
+:root {
+  --neon-pink: #ff00cc;
+  --neon-blue: #00ffff;
+  --dark-bg: #121212;
+  --input-bg: #1e1e1e;
+  --text-color: #ffffff;
+  --accent: var(--neon-blue);
+}
 
 * {
   margin: 0;
@@ -11,6 +19,9 @@ body {
   background: linear-gradient(180deg, #0b0f2e, #0f1635);
   color: #fff;
   min-height: 100vh;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
 }
 
 button {

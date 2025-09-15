@@ -1,0 +1,251 @@
+
+.dashboard {
+
+  padding: 2rem 1rem;
+  top: 0;
+}
+
+.dash-header {
+  margin: 0 auto; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 6rem;
+
+  padding: 1.5rem 3rem;
+  background: linear-gradient(180deg, #d46fff, #9b3dff, #4c1e7d);
+  color:white;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  border-radius: 2rem;
+
+
+}
+
+.hero {
+  position: relative;
+  margin-top: 1.5rem;
+  border-radius: 16px;
+  height: 260px;
+  background: url('/assets/f5b58d7203547efcb3f134743cf19bbe.jpg') center/cover no-repeat, linear-gradient(135deg, rgba(217, 138, 251, 0.25), rgba(0,224,214,0.15));
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11,15,46,0.35), rgba(11,15,46,0.92));
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.75rem;
+  gap: .5rem;
+  color: #fff;
+  z-index: 1;
+}
+
+.hero-content h2 { font-size: 1.8rem; }
+.hero-content p { color: #dfe6ff; }
+
+.hero .btn.primary { align-self: flex-start; margin-top: .25rem; }
+
+.dash-header h2 {
+  font-size: 2rem;
+}
+
+.dash-header nav a {
+  margin-left: 2rem;
+  text-decoration: none;
+  font-weight: 500;
+  color: white;
+  transition: color 0.3s;
+}
+
+.dash-header nav a:hover {
+  color: #ffb3ff;
+}
+
+.dashboard-container {
+  background: #0d1230;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 4px 20px rgba(212, 111, 255, 0.3);
+}
+
+.dashboard-container h2 {
+  font-size: 1.8rem;
+  color: #00e0d6;
+  margin-bottom: 1.5rem;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.quick-actions .btn {
+  padding: 0.8rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.get-started-btn {
+  background: #d46fff;
+  color: #fff;
+  border-radius: 2rem;
+  padding: 0.8rem 1.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+  width: 10rem;
+}
+
+.get-started-btn:hover {
+  background: #9b3dff;
+}
+
+.btn.ghost {
+  border: 2px solid #d46fff;
+  background: transparent;
+  color: #d46fff;
+}
+
+.btn.ghost:hover {
+  background: #d46fff;
+  color: #fff;
+}
+
+.carousel {
+  margin-top: 3rem;
+}
+
+.carousel h1 {
+  margin-bottom: 1rem;
+  color: #00e0d6;
+}
+
+.carousel .track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 40%;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.5rem;
+}
+
+.carousel .track::-webkit-scrollbar {
+  height: 8px;
+}
+
+.carousel .track::-webkit-scrollbar-thumb {
+  background-color: #d46fff;
+  border-radius: 4px;
+}
+
+.carousel .track::-webkit-scrollbar-track {
+  background-color: #0d1230;
+}
+
+.carousel .slide1 {
+  border-radius: 12px;
+  padding: 4rem;
+  scroll-snap-align: start;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(212, 111, 255, 0.3);
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  background: url('/assets/0e2546b9e152d2d81bcf8af753264110.jpg') center/cover no-repeat, linear-gradient(135deg, rgba(212,111,255,0.25), rgba(0,224,214,0.15));  
+  height: 30rem;
+  width: 30rem;
+}
+
+.carousel .slide:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,224,214,0.3);
+}
+
+.carousel .slide::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  border-radius: 12px;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8rem;
+  margin-top: 2rem;
+
+}
+
+.card {
+  position: relative;
+  background: #0d1230;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(212, 111, 255, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  height: 15rem;
+  
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); 
+  z-index: 1;
+  border-radius: 12px;
+}
+
+.card h3, .card p, .card .chip {
+  position: relative; 
+  z-index: 2;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 224, 214, 0.25);
+}
+
+
+.card-top .chip {
+  display: inline-block;
+  background: #d46fff;
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
